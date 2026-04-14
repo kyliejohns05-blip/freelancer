@@ -1,0 +1,57 @@
+/* 1. Requirement: Custom Background Color */
+body {
+    background-color: #fff9e6; /* A soft honey yellow */
+    margin: 0;
+    padding: 0;
+    /* 2. Requirement: Font Family */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+    /* 3. Requirement: Font Color */
+    color: #4a3c00;
+}
+
+/* 4. Requirement: Three Divs styling (using .main-container) */
+.main-container {
+    background-color: #ffffff;
+    border: 3px solid #f39c12;
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    color: #d35400; /* Burnt Orange */
+    font-family: 'Georgia', serif;
+    text-align: center;
+}
+
+nav {
+    background-color: #4a3c00;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.bee-photo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.video-container {
+    text-align: center;
+    margin-top: 20px;
+}
