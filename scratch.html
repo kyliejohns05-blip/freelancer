@@ -1,4 +1,4 @@
-<<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,67 +6,107 @@
     <title>The Beehive - My Scratch Page</title>
     <link rel="stylesheet" href="mystyles.css">
 </head>
-<div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; border: 2px solid #ffcc00;">
-    <h3>The Bee Buzz Riddle Generator</h3>
-    <p id="riddle-text">Click the button for a bee-themed riddle!</p>
-    <button onclick="generateRiddle()">Get Buzzing!</button>
-</div>
-<script>
-function generateRiddle() {
-    const riddles = [
-        "What is a bee's favorite flower? A Bee-gonia!",
-        "What do you call a bee that lives in America? A USB!",
-        "Who is a bee's favorite singer? Bee-yoncé!"
-    ];
-    const random = Math.floor(Math.random() * riddles.length);
-    document.getElementById('riddle-text').innerHTML = riddles[random];
-}
-</script>
 <body>
-<a href="#beemap">Jump to Bee Map</a>
+    <div style="background-color: #f8f9fa; padding: 20px; border-radius: 10px; border: 2px solid #ffcc00;">
+        <h3>The Bee Buzz Riddle Generator</h3>
+        <p id="riddle-text">Click the button for a bee-themed riddle!</p>
+        <button onclick="generateRiddle()">Get Buzzing!</button>
+    </div>
+
+    <a href="#beemap">Jump to Bee Map</a>
     <nav>
-        <a href="index.html">Back to Professional Site</a> 
-        <a href="#tableau-section">Jump to Bee Data</a> </nav>
+        <a href="index.html">Back to Professional Site</a>
+        <a href="#tableau-section">Jump to Bee Data</a>
+    </nav>
 
     <div id="intro-section" class="main-container">
         <h1>The Art of Beekeeping</h1>
         <p>Welcome to my scratch page! Beekeeping is a fascinating hobby that balances nature, biology, and... delicious honey.</p>
-        
         <img src="https://images.unsplash.com/photo-1587334274328-64186a80aeee?q=80&w=500" alt="Honeybee on a flower" class="bee-photo">
     </div>
 
     <div id="info-section" class="main-container">
         <h2>Essential Equipment</h2>
         <p>To start a hive, you need specific gear organized by priority:</p>
-        
+
         <h3>Essential Beekeeping Equipment</h3>
-<ul>
-    <li><strong>Safety Gear</strong>
-        <ul> <li>Ventilated Bee Suit</li>
-            <li>Goatskin Gloves</li>
-            <li>Mesh Veil</li>
+        <ul>
+            <li><strong>Safety Gear</strong>
+                <ul>
+                    <li>Ventilated Bee Suit</li>
+                    <li>Goatskin Gloves</li>
+                    <li>Mesh Veil</li>
+                </ul>
+            </li>
+            <li><strong>The Hive Box</strong></li>
+            <li><strong>Smoker</strong> (to calm the bees)</li>
         </ul>
-    </li>
-    <li><strong>The Hive Box</strong></li>
-    <li><strong>Smoker</strong> (to calm the bees)</li>
-</ul>
     </div>
 
     <div id="tableau-section" class="main-container">
         <h2>Bee Population Data</h2>
         <div class="tableau-placeholder">
-            <p><em><div class='tableauPlaceholder' id='viz1776198438523' style='position: relative'><noscript><a href='#'><img alt='Sheet 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D7&#47;D7G6M6FTB&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='path' value='shared&#47;D7G6M6FTB' /> <param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D7&#47;D7G6M6FTB&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1776198438523');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script></em></p>
+            <div class='tableauPlaceholder' id='viz1776198438523' style='position: relative'>
+                <noscript>
+                    <a href='#'>
+                        <img alt='Sheet 1' src='https://public.tableau.com/static/images/D7/D7G6M6FTB/1_rss.png' style='border: none' />
+                    </a>
+                </noscript>
+                <object class='tableauViz' style='display:none;'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='path' value='shared/D7G6M6FTB' />
+                    <param name='toolbar' value='yes' />
+                    <param name='static_image' value='https://public.tableau.com/static/images/D7/D7G6M6FTB/1.png' />
+                    <param name='animate_transition' value='yes' />
+                    <param name='display_static_image' value='yes' />
+                    <param name='display_spinner' value='yes' />
+                    <param name='display_overlay' value='yes' />
+                    <param name='display_count' value='yes' />
+                    <param name='language' value='en-US' />
+                </object>
+            </div>
         </div>
-<div id="beemap"></div>
+
+        <div id="beemap"></div>
+
         <h3>Learn the Basics</h3>
-        <div class="video-container">
-            <iframe width="560" height="315" 
-    src="https://www.youtube.com/embed/9ePic3dtykk" 
-    title="YouTube video player" 
-    frameborder="0" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-    referrerpolicy="strict-origin-when-cross-origin" 
-    allowfullscreen>
-</iframe>
-        </div>
+       <div class="video-container">
+    <h3>Beekeeping for Absolute Beginners</h3>
+    <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/jeFxOUZreXI" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen>
+    </iframe>
+</div>
+</div>
+        <p>
+            If the video does not load, open it directly:
+            <a href="https://www.youtube.com/watch?v=9ePic3dtykk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+        </p>
     </div>
+
+    <script>
+        function generateRiddle() {
+            const riddles = [
+                "What is a bee's favorite flower? A Bee-gonia!",
+                "What do you call a bee that lives in America? A USB!",
+                "Who is a bee's favorite singer? Bee-yoncé!"
+            ];
+            const random = Math.floor(Math.random() * riddles.length);
+            document.getElementById('riddle-text').innerHTML = riddles[random];
+        }
+
+        var divElement = document.getElementById('viz1776198438523');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+</body>
+</html>
